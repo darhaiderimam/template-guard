@@ -1,0 +1,9 @@
+channel: whatsapp
+category: UTILITY
+header: Order update
+footer: Need help? Reply to this message.
+
+Hi {{1}}, your order {{2}} has shipped and is on the way.
+
+Estimated delivery: {{3}}
+Track your package: https://brand.example/track/{{2}}

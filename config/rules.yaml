@@ -1,0 +1,121 @@
+# Template Guard compliance rules.
+# Adjust thresholds and phrase lists without touching application code.
+
+channels:
+  - whatsapp
+  - email
+
+categories:
+  - UTILITY
+  - MARKETING
+  - AUTHENTICATION
+
+lengths:
+  whatsapp:
+    header: 60
+    body: 1024
+    footer: 60
+    total: 1144
+  email:
+    subject: 78
+    body: 100000
+
+spam_phrases:
+  - act now
+  - limited time
+  - click here
+  - buy now
+  - free money
+  - guaranteed
+  - no credit check
+  - risk free
+  - winner
+  - congratulations you won
+  - double your
+  - make money fast
+  - urgent response
+  - exclusive deal
+  - once in a lifetime
+  - order now
+  - call now
+  - 100% free
+  - cash bonus
+  - no obligation
+
+caps:
+  max_ratio: 0.35
+  min_letters: 20
+
+exclamation:
+  max_count: 2
+  reject_at: 5
+
+opt_out:
+  required_for:
+    - MARKETING
+  phrases:
+    - unsubscribe
+    - opt out
+    - opt-out
+    - stop
+    - reply stop
+    - manage preferences
+    - email preferences
+    - to stop receiving
+
+urls:
+  warn_shorteners:
+    - bit.ly
+    - tinyurl.com
+    - t.co
+    - goo.gl
+    - ow.ly
+    - is.gd
+    - buff.ly
+    - rebrand.ly
+    - short.link
+    - cutt.ly
+  max_urls:
+    whatsapp: 2
+    email: 10
+
+category_hints:
+  utility_signals:
+    - order
+    - shipment
+    - shipping
+    - delivery
+    - invoice
+    - receipt
+    - appointment
+    - confirmation
+    - password
+    - otp
+    - verification
+    - code
+    - ticket
+    - booking
+    - account
+    - status
+    - reminder
+  marketing_signals:
+    - sale
+    - discount
+    - offer
+    - promo
+    - promotion
+    - deal
+    - coupon
+    - newsletter
+    - launch
+    - new arrival
+    - save
+    - "% off"
+    - free shipping
+    - subscribe
+
+verdict:
+  reject_severities:
+    - error
+  revise_severities:
+    - warning

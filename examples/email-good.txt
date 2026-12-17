@@ -1,0 +1,12 @@
+channel: email
+category: MARKETING
+subject: Spring collection is here — 15% for subscribers
+
+Hello {{name}},
+
+Our spring collection just launched. As a subscriber you get 15% off your next order this week.
+
+Shop: https://brand.example/spring
+
+Unsubscribe anytime: https://brand.example/unsubscribe
+Or reply with "unsubscribe" to manage preferences.
