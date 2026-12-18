@@ -5,6 +5,7 @@ from typing import Any
 
 from fastapi import FastAPI, Form, Request
 from fastapi.responses import HTMLResponse, JSONResponse
+from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 from pydantic import ValidationError
 
@@ -13,6 +14,7 @@ from app.checker import TemplateChecker
 from app.models import CheckRequest, CheckResponse
 
 ROOT = Path(__file__).resolve().parent
+REPO_ROOT = ROOT.parent
 templates = Jinja2Templates(directory=str(ROOT / "templates"))
 checker = TemplateChecker.from_config_file()
 
@@ -26,6 +28,10 @@ app = FastAPI(
     contact={"name": "darhaiderimam", "url": "https://github.com/darhaiderimam/template-guard"},
     license_info={"name": "MIT"},
 )
+
+_static = REPO_ROOT / "static"
+if _static.is_dir():
+    app.mount("/static", StaticFiles(directory=str(_static)), name="static")
 
 
 def _empty_form() -> dict[str, str]:
