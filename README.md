@@ -22,6 +22,10 @@ WhatsApp and email **template compliance checker** — catch placeholder, spam, 
 
 Rules live in [`config/rules.yaml`](config/rules.yaml) — tweak thresholds without touching code.
 
+## Deploy on Vercel
+
+Import this GitHub repo in Vercel. Framework: **FastAPI** (auto-detected from `app/main.py`). No build command needed.
+
 ## Quick start (Docker)
 
 ```bash
