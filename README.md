@@ -4,10 +4,17 @@
 [![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.115+-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-black?logo=vercel&logoColor=white)](https://template-guard.vercel.app/)
 
 WhatsApp and email **template compliance checker** — catch placeholder, spam, opt-out, URL, and length issues **before** you submit to Meta or your ESP.
 
 **Verdicts:** `APPROVE` · `REVISE` · `REJECT`
+
+## Live demo
+
+**https://template-guard.vercel.app/**
+
+![Template Guard screenshot](docs/screenshot.png)
 
 ## Features
 
